@@ -1,11 +1,11 @@
 {
   "android-dev-blog": {
     "failCount": 0,
-    "lastItemAt": "2026-11-28T21:39:17.618Z"
+    "lastItemAt": "2026-11-29T21:39:37.794Z"
   },
   "apple-dev-news": {
     "failCount": 0,
-    "lastItemAt": "2026-11-28T21:39:17.618Z"
+    "lastItemAt": "2026-11-29T21:39:37.794Z"
   },
   "appstore-review-guidelines": {
     "failCount": 0,
@@ -25,11 +25,11 @@
   },
   "hn-frontpage": {
     "failCount": 0,
-    "lastItemAt": "2026-11-28T21:39:17.618Z"
+    "lastItemAt": "2026-11-29T21:39:37.794Z"
   },
   "medium-react-native": {
     "failCount": 0,
-    "lastItemAt": "2026-11-28T21:39:17.618Z"
+    "lastItemAt": "2026-11-29T21:39:37.794Z"
   },
   "nitro-releases": {
     "failCount": 0,
@@ -49,14 +49,14 @@
   },
   "reactwg-releases": {
     "failCount": 0,
-    "lastItemAt": "2026-11-28T21:39:17.618Z"
+    "lastItemAt": "2026-11-29T21:39:37.794Z"
   },
   "reanimated-releases": {
     "failCount": 0,
     "lastItemAt": "2026-11-20T21:45:02.950Z"
   },
   "reddit-reactnative": {
-    "failCount": 12,
+    "failCount": 13,
     "issueOpenedFor": "fail",
     "lastItemAt": "2026-11-16T23:18:38.869Z"
   },
@@ -82,66 +82,66 @@
   },
   "yt-anthonygg": {
     "failCount": 0,
-    "lastItemAt": "2026-11-28T21:39:17.618Z"
+    "lastItemAt": "2026-11-29T21:39:37.794Z"
   },
   "yt-bytebytego": {
     "failCount": 0,
-    "lastItemAt": "2026-11-28T21:39:17.618Z"
+    "lastItemAt": "2026-11-29T21:39:37.794Z"
   },
   "yt-callstack": {
     "failCount": 0,
-    "lastItemAt": "2026-11-28T21:39:17.618Z"
+    "lastItemAt": "2026-11-29T21:39:37.794Z"
   },
   "yt-cicekileteknoloji": {
     "failCount": 0,
-    "lastItemAt": "2026-11-28T21:39:17.618Z"
+    "lastItemAt": "2026-11-29T21:39:37.794Z"
   },
   "yt-codeaesthetic": {
     "failCount": 0,
-    "lastItemAt": "2026-11-28T21:39:17.618Z"
+    "lastItemAt": "2026-11-29T21:39:37.794Z"
   },
   "yt-expo": {
     "failCount": 0,
-    "lastItemAt": "2026-11-28T21:39:17.618Z"
+    "lastItemAt": "2026-11-29T21:39:37.794Z"
   },
   "yt-fireship": {
     "failCount": 0,
-    "lastItemAt": "2026-11-28T21:39:17.618Z"
+    "lastItemAt": "2026-11-29T21:39:37.794Z"
   },
   "yt-galaxies": {
     "failCount": 0,
-    "lastItemAt": "2026-11-28T21:39:17.618Z"
+    "lastItemAt": "2026-11-29T21:39:37.794Z"
   },
   "yt-hafifprogramming": {
     "failCount": 0,
-    "lastItemAt": "2026-11-28T21:39:17.618Z"
+    "lastItemAt": "2026-11-29T21:39:37.794Z"
   },
   "yt-hnasr": {
     "failCount": 0,
-    "lastItemAt": "2026-11-28T21:39:17.618Z"
+    "lastItemAt": "2026-11-29T21:39:37.794Z"
   },
   "yt-lowleveltv": {
     "failCount": 0,
-    "lastItemAt": "2026-11-28T21:39:17.618Z"
+    "lastItemAt": "2026-11-29T21:39:37.794Z"
   },
   "yt-melkeydev": {
     "failCount": 0,
-    "lastItemAt": "2026-11-28T21:39:17.618Z"
+    "lastItemAt": "2026-11-29T21:39:37.794Z"
   },
   "yt-primeagen": {
     "failCount": 0,
-    "lastItemAt": "2026-11-28T21:39:17.618Z"
+    "lastItemAt": "2026-11-29T21:39:37.794Z"
   },
   "yt-software-mansion": {
     "failCount": 0,
-    "lastItemAt": "2026-11-28T21:39:17.618Z"
+    "lastItemAt": "2026-11-29T21:39:37.794Z"
   },
   "yt-t3dotgg": {
     "failCount": 0,
-    "lastItemAt": "2026-11-28T21:39:17.618Z"
+    "lastItemAt": "2026-11-29T21:39:37.794Z"
   },
   "yt-wcandillon": {
     "failCount": 0,
-    "lastItemAt": "2026-11-28T21:39:17.618Z"
+    "lastItemAt": "2026-11-29T21:39:37.794Z"
   }
 }
