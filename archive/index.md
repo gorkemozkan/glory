@@ -1,7 +1,8 @@
 # Archive
 
-80 days total.
+81 days total.
 
+- [December 1, 2026](2026-12-01.md) — 19 items
 - [November 30, 2026](2026-11-30.md) — 15 items
 - [November 29, 2026](2026-11-29.md) — 15 items
 - [November 28, 2026](2026-11-28.md) — 15 items
