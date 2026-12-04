@@ -1,10 +1,10 @@
 {
   "https://android-developers.googleblog.com/feeds/posts/default": {
-    "lastModified": "Thu, 03 Dec 2026 16:59:08 GMT"
+    "lastModified": "Fri, 04 Dec 2026 21:42:29 GMT"
   },
   "https://devblogs.microsoft.com/typescript/feed/": {
-    "etag": "W/\"01c7f4d064530ff1ebcbd58bb28daccf\"",
-    "lastModified": "Thu, 03 Dec 2026 22:32:23 GMT"
+    "etag": "W/\"794a0c48eeab72ed5d03a61772cbaf91\"",
+    "lastModified": "Fri, 04 Dec 2026 19:48:44 GMT"
   },
   "https://developer.apple.com/news/rss/news.rss": {
     "lastModified": "Thu, 03 Dec 2026 16:51:38 GMT"
@@ -16,7 +16,7 @@
     "etag": "W/\"69335d560e88ae7f4ccb5db418b26d91\""
   },
   "https://github.com/microsoft/TypeScript/releases.atom": {
-    "etag": "W/\"2198f03e4dce23edb430912091418ee6\""
+    "etag": "W/\"758ad0e32fec39181e75ec37ad4e95aa\""
   },
   "https://github.com/mrousavy/nitro/releases.atom": {
     "etag": "W/\"e71ec9ea63b99bdec9a7f58555565bf1\""
@@ -25,13 +25,13 @@
     "etag": "W/\"687a9ecd6fc0dc7282aa0eb94e7eb1f4\""
   },
   "https://github.com/software-mansion/react-native-reanimated/releases.atom": {
-    "etag": "W/\"7ee31e553bc795819098345c17b5b3d7\""
+    "etag": "W/\"838182fe3ef58856ab85abcd17cdfa7a\""
   },
   "https://github.com/software-mansion/react-native-screens/releases.atom": {
-    "etag": "W/\"96f84e4231451d481ecde7d988430bf7\""
+    "etag": "W/\"25ad2c8ea66c6c861d087f9e14151a98\""
   },
   "https://hnrss.org/frontpage?points=150": {
-    "lastModified": "Fri, 04 Dec 2026 02:12:12 GMT"
+    "lastModified": "Fri, 04 Dec 2026 18:03:19 GMT"
   },
   "https://react.dev/rss.xml": {
     "etag": "W/\"a8d873af6208cbe4c1515d9deea1e000\"",
