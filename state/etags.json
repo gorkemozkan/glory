@@ -3,8 +3,8 @@
     "lastModified": "Fri, 04 Dec 2026 21:42:29 GMT"
   },
   "https://devblogs.microsoft.com/typescript/feed/": {
-    "etag": "W/\"794a0c48eeab72ed5d03a61772cbaf91\"",
-    "lastModified": "Fri, 04 Dec 2026 19:48:44 GMT"
+    "etag": "W/\"197f40ddf0830a0b767dda6892aca5ea\"",
+    "lastModified": "Sat, 05 Dec 2026 00:47:19 GMT"
   },
   "https://developer.apple.com/news/rss/news.rss": {
     "lastModified": "Thu, 03 Dec 2026 16:51:38 GMT"
@@ -19,7 +19,7 @@
     "etag": "W/\"758ad0e32fec39181e75ec37ad4e95aa\""
   },
   "https://github.com/mrousavy/nitro/releases.atom": {
-    "etag": "W/\"e71ec9ea63b99bdec9a7f58555565bf1\""
+    "etag": "W/\"5501cc606b75c01fff475985cc849132\""
   },
   "https://github.com/react-navigation/react-navigation/releases.atom": {
     "etag": "W/\"687a9ecd6fc0dc7282aa0eb94e7eb1f4\""
@@ -28,10 +28,10 @@
     "etag": "W/\"838182fe3ef58856ab85abcd17cdfa7a\""
   },
   "https://github.com/software-mansion/react-native-screens/releases.atom": {
-    "etag": "W/\"25ad2c8ea66c6c861d087f9e14151a98\""
+    "etag": "W/\"d18a510164a05fc67b994f6650defa1d\""
   },
   "https://hnrss.org/frontpage?points=150": {
-    "lastModified": "Fri, 04 Dec 2026 18:03:19 GMT"
+    "lastModified": "Sat, 05 Dec 2026 17:22:31 GMT"
   },
   "https://react.dev/rss.xml": {
     "etag": "W/\"a8d873af6208cbe4c1515d9deea1e000\"",
