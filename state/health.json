@@ -1,11 +1,11 @@
 {
   "android-dev-blog": {
     "failCount": 0,
-    "lastItemAt": "2026-12-08T22:18:46.275Z"
+    "lastItemAt": "2026-12-09T23:18:35.958Z"
   },
   "apple-dev-news": {
     "failCount": 0,
-    "lastItemAt": "2026-12-07T21:40:38.358Z"
+    "lastItemAt": "2026-12-09T23:18:35.958Z"
   },
   "appstore-review-guidelines": {
     "failCount": 0,
@@ -18,7 +18,7 @@
   },
   "googleplay-policy-deadlines": {
     "failCount": 0,
-    "lastItemAt": "2026-10-29T21:44:49.743Z"
+    "lastItemAt": "2026-12-09T23:18:35.958Z"
   },
   "hermes-releases": {
     "failCount": 0,
@@ -26,11 +26,11 @@
   },
   "hn-frontpage": {
     "failCount": 0,
-    "lastItemAt": "2026-12-08T22:18:46.275Z"
+    "lastItemAt": "2026-12-09T23:18:35.958Z"
   },
   "medium-react-native": {
     "failCount": 0,
-    "lastItemAt": "2026-12-08T22:18:46.275Z"
+    "lastItemAt": "2026-12-09T23:18:35.958Z"
   },
   "nitro-releases": {
     "failCount": 0,
@@ -38,7 +38,7 @@
   },
   "npm-deps": {
     "failCount": 0,
-    "lastItemAt": "2026-12-07T21:40:38.358Z"
+    "lastItemAt": "2026-12-09T23:18:35.958Z"
   },
   "react-blog": {
     "failCount": 0,
@@ -50,7 +50,7 @@
   },
   "reactwg-releases": {
     "failCount": 0,
-    "lastItemAt": "2026-12-08T22:18:46.275Z"
+    "lastItemAt": "2026-12-09T23:18:35.958Z"
   },
   "reanimated-releases": {
     "failCount": 0,
@@ -64,86 +64,86 @@
   },
   "rn-blog": {
     "failCount": 0,
-    "lastItemAt": "2026-12-03T04:50:30.082Z"
+    "lastItemAt": "2026-12-09T23:18:35.958Z"
   },
   "rn-releases": {
     "failCount": 0,
-    "lastItemAt": "2026-12-07T21:40:38.358Z"
+    "lastItemAt": "2026-12-09T23:18:35.958Z"
   },
   "screens-releases": {
     "failCount": 0,
-    "lastItemAt": "2026-12-08T22:18:46.275Z"
+    "lastItemAt": "2026-12-09T23:18:35.958Z"
   },
   "ts-devblog": {
     "failCount": 0,
-    "lastItemAt": "2026-12-05T21:50:29.326Z"
+    "lastItemAt": "2026-12-09T23:18:35.958Z"
   },
   "typescript-releases": {
     "failCount": 0,
-    "lastItemAt": "2026-12-04T21:56:23.277Z"
+    "lastItemAt": "2026-12-09T23:18:35.958Z"
   },
   "yt-anthonygg": {
     "failCount": 0,
-    "lastItemAt": "2026-12-08T22:18:46.275Z"
+    "lastItemAt": "2026-12-09T23:18:35.958Z"
   },
   "yt-bytebytego": {
     "failCount": 0,
-    "lastItemAt": "2026-12-08T22:18:46.275Z"
+    "lastItemAt": "2026-12-09T23:18:35.958Z"
   },
   "yt-callstack": {
     "failCount": 0,
-    "lastItemAt": "2026-12-08T22:18:46.275Z"
+    "lastItemAt": "2026-12-09T23:18:35.958Z"
   },
   "yt-cicekileteknoloji": {
     "failCount": 0,
-    "lastItemAt": "2026-12-08T22:18:46.275Z"
+    "lastItemAt": "2026-12-09T23:18:35.958Z"
   },
   "yt-codeaesthetic": {
     "failCount": 0,
-    "lastItemAt": "2026-12-08T22:18:46.275Z"
+    "lastItemAt": "2026-12-09T23:18:35.958Z"
   },
   "yt-expo": {
     "failCount": 0,
-    "lastItemAt": "2026-12-08T22:18:46.275Z"
+    "lastItemAt": "2026-12-09T23:18:35.958Z"
   },
   "yt-fireship": {
     "failCount": 0,
-    "lastItemAt": "2026-12-08T22:18:46.275Z"
+    "lastItemAt": "2026-12-09T23:18:35.958Z"
   },
   "yt-galaxies": {
     "failCount": 0,
-    "lastItemAt": "2026-12-08T22:18:46.275Z"
+    "lastItemAt": "2026-12-09T23:18:35.958Z"
   },
   "yt-hafifprogramming": {
     "failCount": 0,
-    "lastItemAt": "2026-12-08T22:18:46.275Z"
+    "lastItemAt": "2026-12-09T23:18:35.958Z"
   },
   "yt-hnasr": {
     "failCount": 0,
-    "lastItemAt": "2026-12-08T22:18:46.275Z"
+    "lastItemAt": "2026-12-09T23:18:35.958Z"
   },
   "yt-lowleveltv": {
     "failCount": 0,
-    "lastItemAt": "2026-12-08T22:18:46.275Z"
+    "lastItemAt": "2026-12-09T23:18:35.958Z"
   },
   "yt-melkeydev": {
     "failCount": 0,
-    "lastItemAt": "2026-12-08T22:18:46.275Z"
+    "lastItemAt": "2026-12-09T23:18:35.958Z"
   },
   "yt-primeagen": {
     "failCount": 0,
-    "lastItemAt": "2026-12-08T22:18:46.275Z"
+    "lastItemAt": "2026-12-09T23:18:35.958Z"
   },
   "yt-software-mansion": {
     "failCount": 0,
-    "lastItemAt": "2026-12-08T22:18:46.275Z"
+    "lastItemAt": "2026-12-09T23:18:35.958Z"
   },
   "yt-t3dotgg": {
     "failCount": 0,
-    "lastItemAt": "2026-12-08T22:18:46.275Z"
+    "lastItemAt": "2026-12-09T23:18:35.958Z"
   },
   "yt-wcandillon": {
     "failCount": 0,
-    "lastItemAt": "2026-12-08T22:18:46.275Z"
+    "lastItemAt": "2026-12-09T23:18:35.958Z"
   }
 }
