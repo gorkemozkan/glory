@@ -1,13 +1,13 @@
 {
   "https://android-developers.googleblog.com/feeds/posts/default": {
-    "lastModified": "Thu, 10 Dec 2026 21:36:48 GMT"
+    "lastModified": "Fri, 11 Dec 2026 12:01:29 GMT"
   },
   "https://devblogs.microsoft.com/typescript/feed/": {
-    "etag": "W/\"c7d3e3381def43c571b841386222b9b0\"",
-    "lastModified": "Fri, 11 Dec 2026 00:19:50 GMT"
+    "etag": "W/\"fce488985bda066833667507126c1be2\"",
+    "lastModified": "Fri, 11 Dec 2026 17:34:00 GMT"
   },
   "https://developer.apple.com/news/rss/news.rss": {
-    "lastModified": "Fri, 11 Dec 2026 00:26:18 GMT"
+    "lastModified": "Fri, 11 Dec 2026 19:37:09 GMT"
   },
   "https://github.com/facebook/hermes/releases.atom": {
     "etag": "W/\"1c58926ee9fe24db7455fd455e1a31d9\""
@@ -31,13 +31,13 @@
     "etag": "W/\"312aecf960c7038e586dd5c4d7110e65\""
   },
   "https://hnrss.org/frontpage?points=150": {
-    "lastModified": "Thu, 10 Dec 2026 20:48:43 GMT"
+    "lastModified": "Fri, 11 Dec 2026 18:57:48 GMT"
   },
   "https://react.dev/rss.xml": {
     "etag": "W/\"c0e9848ec2734ddc382d542b1bef76a7\"",
     "lastModified": "Mon, 07 Dec 2026 16:14:04 GMT"
   },
   "https://reactnative.dev/blog/rss.xml": {
-    "etag": "W/\"bbc16f47bd2a573ace72333b7c5babc1-ssl\""
+    "etag": "W/\"cf12f4db9ba268d9b28ffea522aa1782-ssl\""
   }
 }
